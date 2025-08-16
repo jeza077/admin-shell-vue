@@ -1,0 +1,11 @@
+/* src/assets/main.css */
+@import "tailwindcss";
+
+/* Plugins v4 (opcional, muy útil en admin UIs) */
+/* @plugin "@tailwindcss/forms"; */
+
+/* Tipografía Inter por defecto (opcional, ver paso 3) */
+@theme {
+  --font-sans: InterVariable, ui-sans-serif, system-ui, sans-serif;
+  --font-sans--font-feature-settings: 'cv02', 'cv03', 'cv04', 'cv11';
+}
