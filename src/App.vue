@@ -1,9 +1,9 @@
 <template>
-  <AppShell>
+  <CatalystShell>
     <RouterView />
-  </AppShell>
+  </CatalystShell>
 </template>
 
 <script setup lang="ts">
-import AppShell from './layouts/AppShell.vue'
+import CatalystShell from './components/CatalystShell.vue'
 </script>
