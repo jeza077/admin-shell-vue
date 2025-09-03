@@ -3,6 +3,17 @@
 
 /* Plugins v4 (opcional, muy útil en admin UIs) */
 /* @plugin "@tailwindcss/forms"; */
+@custom-variant dark (&:where(.dark, .dark *));
+
+.theme-anim :where(*, *::before, *::after) {
+  transition:
+    background-color .30s,
+    color .30s,
+    border-color .30s,
+    box-shadow .30s,
+    fill .30s,
+    stroke .30s;
+}
 
 /* Tipografía Inter por defecto (opcional, ver paso 3) */
 @theme {
